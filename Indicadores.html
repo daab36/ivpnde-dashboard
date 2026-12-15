@@ -5,26 +5,33 @@
 <title>Tablero IV PNDE 2026-2035 · Indicadores de seguimiento</title>
 <style>
 :root{
- --bg:#faf3fe;--panel:#fff;--panel2:#fdf7ff;--ink:#1a1a1a;--muted:#717171;--line:#ecd9f6;
- --navy:#5f2879;--blue:#8a3fa0;--accent:#fc00ad;--good:#2e7d5b;--warn:#b4881f;--bad:#f7177c;
- --e1:#5f2879;--e2:#fc00ad;--e3:#8a3fa0;--shadow:0 1px 3px rgba(22,35,58,.07),0 6px 20px rgba(22,35,58,.06);}
+ --bg:#fcf7f2;--panel:#fff;--panel2:#fdf9f4;--ink:#1f1512;--muted:#6b5d58;--line:#eadfd6;
+ --navy:#B43737;--blue:#003087;--accent:#B43737;--good:#2e7d5b;--warn:#b4881f;--bad:#CE1126;
+ --e1:#B43737;--e2:#e0ac00;--e3:#003087;--shadow:0 1px 3px rgba(31,21,18,.07),0 6px 20px rgba(31,21,18,.06);}
 @media (prefers-color-scheme:dark){:root{
- --bg:#11151d;--panel:#181d27;--panel2:#1d232f;--ink:#e6ebf4;--muted:#93a0b5;--line:#2a3242;
- --navy:#c79be8;--blue:#b07fd0;--accent:#ff5bc6;--good:#5fbb8f;--warn:#dcb455;--bad:#e0776b;
- --e1:#c79be8;--e2:#ff5bc6;--e3:#b07fd0;--shadow:0 1px 3px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25);}}
+ --bg:#1a1210;--panel:#241a17;--panel2:#2b201c;--ink:#f3e9e3;--muted:#b9a79f;--line:#3a2b26;
+ --navy:#e89090;--blue:#8fb0e6;--accent:#e89090;--good:#5fbb8f;--warn:#dcb455;--bad:#e8897f;
+ --e1:#e89090;--e2:#f0c33a;--e3:#8fb0e6;--shadow:0 1px 3px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25);}}
+.gov-bar{background:#B43737;color:#fff;padding:9px 20px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.gov-bar .gob{font-weight:900;font-size:1rem;line-height:1}
+.gov-bar .gob small{display:block;font-weight:700;font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;opacity:.85;margin-top:3px}
+.gov-bar .men{font-weight:700;font-size:.78rem;text-align:right;opacity:.95;line-height:1.25}
+.tricolor{height:6px;display:flex}.tricolor i{flex:1}.tricolor .a{background:#FCD116;flex:2}.tricolor .z{background:#003087}.tricolor .r{background:#CE1126}
+.govfoot{background:#B43737;color:#fff;padding:18px 20px;text-align:center;font-size:.78rem;line-height:1.5;opacity:.97}
+.govfoot strong{font-weight:800}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 'Nunito Sans','Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
 .wrap{max-width:1280px;margin:0 auto;padding:0 20px 60px}
-header{background:linear-gradient(135deg,#5f2879,#3d1654 60%,#5f2879);color:#fff;padding:26px 0 22px;margin-bottom:22px}
+header{background:linear-gradient(135deg,#B43737,#8f2a2a 60%,#B43737);color:#fff;padding:26px 0 22px;margin-bottom:22px}
 
 header .wrap{padding-bottom:0}
-.brand{font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:#b9cbe8;font-weight:600}
+.brand{font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:#f2cccc;font-weight:600}
 h1{margin:6px 0 4px;font-size:25px;font-weight:650;letter-spacing:-.01em}
-.sub{color:#c3d3ec;font-size:13.5px;margin:0}
+.sub{color:#f2d2d2;font-size:13.5px;margin:0}
 .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
 .kpi{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.16);border-radius:10px;padding:11px 13px}
 .kpi b{display:block;font-size:22px;font-weight:650;line-height:1.2}
-.kpi span{font-size:11.5px;color:#c3d3ec}
+.kpi span{font-size:11.5px;color:#f2d2d2}
 .bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 16px}
 .lbl{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-right:4px}
 .chip{border:1px solid var(--line);background:var(--panel);color:var(--muted);border-radius:20px;padding:6px 14px;font-size:13px;cursor:pointer;transition:.15s;font-weight:500}
@@ -66,6 +73,8 @@ table.rk td:last-child{text-align:right;font-weight:600}
 .footer{margin-top:30px;color:var(--muted);font-size:12px;text-align:center}
 </style></head>
 <body>
+<div class="gov-bar"><span class="gob">Gobierno de Colombia<small>Ministerio de Educación Nacional</small></span><span class="men">IV Plan Nacional Decenal de Educación<br>2026 – 2035</span></div>
+<div class="tricolor"><i class="a"></i><i class="z"></i><i class="r"></i></div>
 <header><div class="wrap">
  <div class="brand">IV Plan Nacional Decenal de Educación · 2026-2035</div>
  <h1>Indicadores de seguimiento</h1>
@@ -163,4 +172,6 @@ function detalle(id){const ind=IX[id];const c='var('+EC[ind.eje]+')';const s=ser
  el.querySelector('.back').onclick=()=>{home();window.scrollTo(0,0);};window.scrollTo(0,0);}
 document.getElementById('foot').textContent='IV PNDE 2026-2035 · '+D.meta.fuente+' · '+D.indicadores.length+' indicadores';
 kpis();chips();home();
-</script></body></html>
+</script><div class="tricolor"><i class="a"></i><i class="z"></i><i class="r"></i></div>
+<div class="govfoot"><strong>IV Plan Nacional Decenal de Educación 2026-2035</strong> · Por el Derecho a la Educación<br>Ministerio de Educación Nacional · Gobierno de Colombia</div>
+</body></html>
